@@ -1,0 +1,6 @@
+__pycache__/
+/*.png
+*.bat
+daten/
+AUFGABEN_Darija.md
+.ipynb_checkpoints/
